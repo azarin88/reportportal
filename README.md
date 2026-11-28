@@ -65,3 +65,17 @@
    gradlew clean test
    ```
 3. Открыть `http://localhost:8080` → **Automated Launches**  → `Card Delivery Tests`.
+
+
+
+## Что должно получиться. 
+<img width="2549" height="1403" alt="msedge_FfaD4FWaTr" src="https://github.com/user-attachments/assets/f7c5221f-0019-419b-be98-8c5a0fb9d95a" />
+
+
+<img width="2549" height="1403" alt="msedge_PEqcsPkcFU" src="https://github.com/user-attachments/assets/0628337d-c915-46cf-b190-44e0ecf9d722" />
+
+
+<img width="2549" height="1403" alt="msedge_wxG61IaHAC" src="https://github.com/user-attachments/assets/0457719b-10a8-4cd1-91f4-4071ead5e631" />
+
+
+
